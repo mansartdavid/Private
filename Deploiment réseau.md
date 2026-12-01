@@ -11,10 +11,7 @@ Standard permetant à une station de démarer depuis le reseau, même sans ISO
 3 - Client > Contact WDS et DL programme
 
 1 - DORA :  
-Discover - demande adresse IP
-Offer - Envoie de l'adresse   
-Request - demande MaJ
-Acknowlegde - MaJ terminée
+Discover - demande adresse IP Offer - Envoie de l'adresse Request - demande MaJ Acknowlegde - MaJ terminée
 
 2 - tranfert TFTP  
 3 - Exeution NBP  
