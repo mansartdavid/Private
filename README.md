@@ -1,0 +1,24 @@
+# 📁 Private — Sommaire
+
+Bienvenue dans mon dépôt personnel. Retrouvez ci-dessous les documents et les travaux pratiques, classés par chapitre avec un accès direct à chaque fichier.
+
+## 📄 1. Documents
+
+| Document | Accès |
+|---|---|
+| CV — David Mansart | Documents/DavidMansart_CV.pdf |
+| MCU Marvel | Documents/MCU%20Marvel.md |
+| Codes Netflix | Documents/Netflix.md |
+
+## 🧪 2. Travaux pratiques (TP)
+
+| TP | Accès |
+|---|---|
+| Cisco — Création d'un parc informatique de PME | TP/TP-CISCO%20Parc%20PME.md |
+| Cisco — VLAN | TP/TP-CISCO-VLAN.md |
+| Contrôleur de domaine, Exchange et GLPI | TP/TP-DC-EXCHANGE-GLPI.md |
+| Déploiement (DP) | TP/TP-DP.md |
+
+---
+
+*Index personnel des fichiers du dépôt `Private`.*
