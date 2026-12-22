@@ -6,9 +6,9 @@ Bienvenue dans mon dépôt personnel. Retrouvez ci-dessous les documents et les 
 
 | Document | Accès |
 |---|---|
-| [CV — David Mansart] | (https://github.com/mansartdavid/Private/blob/main/Documents/DavidMansart_CV.pdf)|
-| MCU Marvel | Documents/MCU%20Marvel.md |
-| Codes Netflix | Documents/Netflix.md |
+| CV — David Mansart | [Lien vers CV](https://github.com/mansartdavid/Private/blob/main/Documents/DavidMansart_CV.pdf)|
+| Liste du MCU Marvel dans l'ordre de suivi | [MCU](https://github.com/mansartdavid/Private/blob/main/Documents/MCU%20Marvel.md) |
+| Liste des codes Netflix par catégorie | [NETFLIX](https://github.com/mansartdavid/Private/blob/main/Documents/Netflix.md) |
 
 ## 🧪 2. Travaux pratiques (TP)
 
