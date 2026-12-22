@@ -1,4 +1,4 @@
-# TP n°02 — Création d'un parc informatique de PME
+# TP n°01 — Création d'un parc informatique de PME
 
 **Cisco Packet Tracer | Formation TSSR | Niveau débutant progressif → intermédiaire**  
 **Durée indicative :** 2 à 3 heures  
