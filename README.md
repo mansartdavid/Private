@@ -6,7 +6,7 @@ Bienvenue dans mon dépôt personnel. Retrouvez ci-dessous les documents et les 
 
 | Document | Accès |
 |---|---|
-| CV — David Mansart | Documents/DavidMansart_CV.pdf |
+| [CV — David Mansart] | (https://github.com/mansartdavid/Private/blob/main/Documents/DavidMansart_CV.pdf)|
 | MCU Marvel | Documents/MCU%20Marvel.md |
 | Codes Netflix | Documents/Netflix.md |
 
