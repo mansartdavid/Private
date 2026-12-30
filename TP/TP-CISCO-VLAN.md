@@ -79,18 +79,22 @@ Les **deux PC clients** doivent recevoir leur configuration IPv4 automatiquement
 ### Mission 1 — Infrastructure réseau
 
 - [ ] Nommer les équipements R1, SW1 et SRV-01.
+- [ ] SCREEN
 - [ ] Créer les VLAN 10, 20 et 30.
 - [ ] Affecter les ports du switch aux VLAN correspondants.
 - [ ] Configurer la liaison trunk entre R1 et SW1.
 - [ ] Assurer le routage inter-VLAN.
+- [ ] SCREEN
 
 ### Mission 2 — Service DHCP
 
 - [ ] Activer le service DHCP **sur SRV-01**, pas sur le routeur.
 - [ ] Créer le pool **ADMIN** : `192.168.10.100` à `192.168.10.149` (50 adresses).
 - [ ] Créer le pool **TECH** : `192.168.20.100` à `192.168.20.149` (50 adresses).
+- [ ] SCREEN
 - [ ] Distribuer à chaque client le bon masque, la bonne passerelle et le serveur DNS `192.168.30.10`.
 - [ ] Permettre aux requêtes DHCP des VLAN clients d'atteindre le serveur du VLAN 30.
+- [ ] SCREEN
 
 ### Mission 3 — Service DNS
 
@@ -98,17 +102,20 @@ Les **deux PC clients** doivent recevoir leur configuration IPv4 automatiquement
 - [ ] Créer l'enregistrement **A** `intranet.tyria.test` → `192.168.30.10`.
 - [ ] Créer l'enregistrement **A** `serveur.tyria.test` → `192.168.30.10`.
 - [ ] Vérifier la résolution des deux noms depuis les deux PC.
+- [ ] SCREEN NSLOOKUP
 
 ### Mission 4 — Service HTTP
 
 - [ ] Activer HTTP sur SRV-01.
 - [ ] Personnaliser la page d'accueil avec le texte : **Bienvenue sur l'intranet de Tyria Informatique**.
 - [ ] Rendre la page accessible depuis les deux VLAN clients par son nom DNS.
+- [ ] SCREEN DEUX PC, DEUX ADRESSES
 
 ### Mission 5 — Validation
 
 - [ ] Contrôler l'adressage automatique des deux PC.
 - [ ] Tester les passerelles et la connectivité inter-VLAN.
+- [ ] SCREEN
 - [ ] Tester les deux noms DNS.
 - [ ] Ouvrir la page intranet depuis les deux PC.
 - [ ] Enregistrer la configuration des équipements et le projet Packet Tracer.
