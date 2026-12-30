@@ -127,7 +127,7 @@ Les **deux PC clients** doivent recevoir leur configuration IPv4 automatiquement
 | DNS intranet | X | |
 | DNS serveur | X | |
 | HTTP PC-ADM | X | |
-| HTTP PC-TECH | X | |
+| HTTP PC-TECH | X | |  
   
   
 [RESULTAT OBTENU EN .pkt](https://github.com/mansartdavid/Private/blob/main/TP/TP-CISCO-VLAN.pkt)
