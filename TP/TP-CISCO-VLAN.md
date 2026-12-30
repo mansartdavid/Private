@@ -113,19 +113,7 @@ Les **deux PC clients** doivent recevoir leur configuration IPv4 automatiquement
 - [ ] Ouvrir la page intranet depuis les deux PC.
 - [ ] Enregistrer la configuration des équipements et le projet Packet Tracer.
 
-## 5. Tests de recette
 
-| Test | Résultat attendu |
-|---|---|
-| `ipconfig /all` sur PC-ADM | IPv4 entre `192.168.10.100` et `192.168.10.149`, masque `/24`, passerelle `192.168.10.1`, DNS `192.168.30.10` |
-| `ipconfig /all` sur PC-TECH | IPv4 entre `192.168.20.100` et `192.168.20.149`, masque `/24`, passerelle `192.168.20.1`, DNS `192.168.30.10` |
-| `ping 192.168.30.10` depuis les deux PC | Réponses reçues |
-| `ping 192.168.20.1` depuis PC-ADM | Réponses reçues |
-| `nslookup intranet.tyria.test` | Résolution vers `192.168.30.10` |
-| `nslookup serveur.tyria.test` | Résolution vers `192.168.30.10` |
-| Navigateur : `http://intranet.tyria.test` | Page personnalisée visible depuis les deux PC |
-
-> **Observation :** utiliser le mode **Simulation** de Packet Tracer pour observer les échanges DHCP (DORA), les requêtes DNS et le trafic HTTP.
 
 ### Tableau de résultats à compléter
 
@@ -141,30 +129,5 @@ Les **deux PC clients** doivent recevoir leur configuration IPv4 automatiquement
 | HTTP PC-ADM |X | |
 | HTTP PC-TECH |X | |
 
-## 6. Bonus facultatif — Dépannage
-
-Une fois le réseau opérationnel, provoquer volontairement **un incident à la fois**, puis revenir à l'état fonctionnel avant le suivant :
-
-1. Configurer une mauvaise passerelle dans le pool DHCP TECH.
-2. Configurer une mauvaise adresse IPv4 pour `intranet.tyria.test`.
-3. Désactiver le service HTTP sur SRV-01.
-
-Pour chaque incident, documenter :
-
-- le symptôme observé ;
-- la cause identifiée ;
-- le test de diagnostic ;
-- la correction appliquée.
-
-## 7. Livrables attendus
-
-- **`TP01_Tyria_Services_Reseau.pkt`** : projet Cisco Packet Tracer fonctionnel.
-- **`TP01_Compte_Rendu.md`** : captures, résultats, difficultés rencontrées et solutions trouvées.
-
-**Rangement suggéré :** `T:\01 - Cours\CISCO TP\TP01_DHCP_DNS_HTTP\`
-
-## 8. Critère de réussite
-
-Les deux PC doivent obtenir automatiquement leur configuration réseau, communiquer avec le serveur et ouvrir l'intranet par son **nom DNS**.
 
 RESULTAT OBTENU
