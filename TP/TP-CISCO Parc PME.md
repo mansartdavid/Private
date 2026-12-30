@@ -217,4 +217,9 @@ Le TP est réussi lorsque :
 4. Les communications locales fonctionnent entre les deux switchs.
 5. Le DNS résout les deux noms internes.
 6. L'intranet s'ouvre par nom DNS depuis les postes clients.
-7. Tu peux expliquer **le rôle du switch, du routeur, du DHCP et du DNS**
+7. Tu peux expliquer **le rôle du switch, du routeur, du DHCP et du DNS**  
+  
+  
+  
+[RESULTAT OBTENU EN .pkt](https://github.com/mansartdavid/Private/blob/main/TP/TP-Cisco%20HOME.pkt) 
+
