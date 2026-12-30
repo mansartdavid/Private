@@ -1,4 +1,4 @@
-# TP Cisco Packet Tracer n°01 — Services réseau d'une PME
+# TP Cisco Packet Tracer n°02 — Services réseau d'une PME
 
 **Niveau :** Intermédiaire (TSSR)  
 **Durée indicative :** 2 à 3 heures  
