@@ -129,17 +129,17 @@ Les **deux PC clients** doivent recevoir leur configuration IPv4 automatiquement
 
 ### Tableau de résultats à compléter
 
-| Test | Réussi / Échoué | Observation ou capture |
+| Test | Réussi  |  Échoué |
 |---|---|---|
-| DHCP PC-ADM | | |
-| DHCP PC-TECH | | |
-| Ping serveur depuis PC-ADM | | |
-| Ping serveur depuis PC-TECH | | |
-| Ping inter-VLAN | | |
-| DNS intranet | | |
-| DNS serveur | | |
-| HTTP PC-ADM | | |
-| HTTP PC-TECH | | |
+| DHCP PC-ADM |X | |
+| DHCP PC-TECH |X | |
+| Ping serveur depuis PC-ADM |X | |
+| Ping serveur depuis PC-TECH |X | |
+| Ping inter-VLAN |X | |
+| DNS intranet |X | |
+| DNS serveur |X | |
+| HTTP PC-ADM |X | |
+| HTTP PC-TECH |X | |
 
 ## 6. Bonus facultatif — Dépannage
 
@@ -167,4 +167,4 @@ Pour chaque incident, documenter :
 
 Les deux PC doivent obtenir automatiquement leur configuration réseau, communiquer avec le serveur et ouvrir l'intranet par son **nom DNS**.
 
-**Aucun corrigé ni commande de configuration n'est fourni dans cet énoncé.**
+RESULTAT OBTENU
