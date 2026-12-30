@@ -130,4 +130,4 @@ Les **deux PC clients** doivent recevoir leur configuration IPv4 automatiquement
 | HTTP PC-TECH |X | |
 
 
-RESULTAT OBTENU
+[RESULTAT OBTENU EN .pkt](https://github.com/mansartdavid/Private/blob/main/TP/TP-CISCO-VLAN.pkt)
