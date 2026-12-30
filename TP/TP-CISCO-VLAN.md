@@ -79,22 +79,22 @@ Les **deux PC clients** doivent recevoir leur configuration IPv4 automatiquement
 ### Mission 1 — Infrastructure réseau
 
 - [ ] Nommer les équipements R1, SW1 et SRV-01.
-- [ ] SCREEN
+- [ ] SCREEN TP-01 INFRA
 - [ ] Créer les VLAN 10, 20 et 30.
 - [ ] Affecter les ports du switch aux VLAN correspondants.
 - [ ] Configurer la liaison trunk entre R1 et SW1.
 - [ ] Assurer le routage inter-VLAN.
-- [ ] SCREEN
+- [ ] SCREEN TP-01 VLAN TRUNK ROUTAGE
 
 ### Mission 2 — Service DHCP
 
 - [ ] Activer le service DHCP **sur SRV-01**, pas sur le routeur.
 - [ ] Créer le pool **ADMIN** : `192.168.10.100` à `192.168.10.149` (50 adresses).
 - [ ] Créer le pool **TECH** : `192.168.20.100` à `192.168.20.149` (50 adresses).
-- [ ] SCREEN
+- [ ] SCREEN POOL CONFIG
 - [ ] Distribuer à chaque client le bon masque, la bonne passerelle et le serveur DNS `192.168.30.10`.
 - [ ] Permettre aux requêtes DHCP des VLAN clients d'atteindre le serveur du VLAN 30.
-- [ ] SCREEN
+- [ ] SCREEN DISTRI 
 
 ### Mission 3 — Service DNS
 
@@ -115,7 +115,7 @@ Les **deux PC clients** doivent recevoir leur configuration IPv4 automatiquement
 
 - [ ] Contrôler l'adressage automatique des deux PC.
 - [ ] Tester les passerelles et la connectivité inter-VLAN.
-- [ ] SCREEN
+- [ ] SCREEN CONNECT
 - [ ] Tester les deux noms DNS.
 - [ ] Ouvrir la page intranet depuis les deux PC.
 - [ ] Enregistrer la configuration des équipements et le projet Packet Tracer.
