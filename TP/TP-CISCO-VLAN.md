@@ -119,15 +119,15 @@ Les **deux PC clients** doivent recevoir leur configuration IPv4 automatiquement
 
 | Test | Réussi  |  Échoué |
 |---|---|---|
-| DHCP PC-ADM |X | |
-| DHCP PC-TECH |X | |
-| Ping serveur depuis PC-ADM |X | |
-| Ping serveur depuis PC-TECH |X | |
-| Ping inter-VLAN |X | |
-| DNS intranet |X | |
-| DNS serveur |X | |
-| HTTP PC-ADM |X | |
-| HTTP PC-TECH |X | |
-
-
+| DHCP PC-ADM | X | |
+| DHCP PC-TECH | X | |
+| Ping serveur depuis PC-ADM | X | |
+| Ping serveur depuis PC-TECH | X | |
+| Ping inter-VLAN | X | |
+| DNS intranet | X | |
+| DNS serveur | X | |
+| HTTP PC-ADM | X | |
+| HTTP PC-TECH | X | |
+  
+  
 [RESULTAT OBTENU EN .pkt](https://github.com/mansartdavid/Private/blob/main/TP/TP-CISCO-VLAN.pkt)
