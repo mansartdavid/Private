@@ -1,127 +1,112 @@
-# Intégration réseau — Laboratoire virtuel TSSR
+# NOVATECH — Projet d'intégration réseau
 
-![Statut](https://img.shields.io/badge/Statut-En%20cours-blue) ![Environnement](https://img.shields.io/badge/Environnement-Virtuel-informational)
+**Mise en situation professionnelle | Formation TSSR | Environnement 100 % virtuel**
 
-## Présentation
+## Présentation de l'entreprise
 
-Ce dossier regroupe mes travaux pratiques consacrés au **métier de technicien d'intégration réseau**, dans le cadre de ma formation **TSSR (Technicien supérieur systèmes et réseaux)**.
+**NOVATECH** est une PME fictive de **30 collaborateurs** qui vient d'emménager dans de nouveaux locaux. Ses équipes sont réparties entre quatre services : **Direction, Administration, Technique et Commercial**.
 
-L'objectif est de reproduire des situations professionnelles : analyser un besoin client, concevoir une architecture, déployer les services, sécuriser les communications, réaliser les tests de recette et documenter la livraison.
+Pour accompagner son activité, l'entreprise confie à **NetSys Solutions**, prestataire informatique fictif, la conception et le déploiement d'une nouvelle infrastructure réseau. Le projet doit permettre aux collaborateurs d'accéder aux ressources nécessaires tout en séparant les différents services et en contrôlant les communications.
 
-> **100 % virtuel :** aucune manipulation ni aucun câblage physique. Les équipements et les connexions sont simulés dans Cisco Packet Tracer. Les éventuelles machines virtuelles VMware seront indiquées explicitement dans les TP concernés.
+Dans ce scénario, j'interviens en tant que **technicien d'intégration réseau**. Je suis chargé de préparer l'architecture, de configurer les équipements, de mettre en service les services réseau, de vérifier la sécurité et de documenter la livraison.
 
-## Objectifs pédagogiques
+> **Périmètre du laboratoire :** toutes les opérations sont réalisées dans **Cisco Packet Tracer**. Les équipements, postes et connexions sont simulés. Aucun câblage ni matériel physique n'est nécessaire.
 
-- Analyser un cahier des charges et traduire les besoins en choix techniques.
-- Concevoir une topologie logique et un plan d'adressage IPv4.
-- Mettre en œuvre des VLAN, des trunks et du routage inter-VLAN.
-- Déployer et vérifier les services DHCP, DNS et HTTP.
-- Configurer l'administration distante et les règles de filtrage.
-- Diagnostiquer les incidents avec une méthode reproductible.
-- Produire des livrables exploitables par un autre technicien.
+## Cahier des charges général
 
-## Environnement de laboratoire
+Le document de référence présente les besoins de NOVATECH, les contraintes techniques, les équipements virtuels disponibles, les réseaux à prévoir et les critères de réussite.
 
-| Outil | Utilisation |
-| --- | --- |
-| Cisco Packet Tracer | Simulation des équipements réseau, postes et services |
-| VMware (facultatif selon le TP) | Virtualisation de systèmes et de serveurs |
-| GitHub | Versionnement, documentation et conservation des preuves |
-| Markdown | Comptes rendus, procédures et tableaux de recette |
+**[Consulter le cahier des charges global](https://github.com/mansartdavid/Private/blob/main/TP/Integration-Reseau/Cahier%20des%20Charges.md))**
 
-## Travaux pratiques
+Ce document est à consulter avant de commencer les cinq chapitres.
 
-| TP | Sujet | Statut |
-| --- | --- | --- |
-| [TP 04](TP04-Integration-Reseau-Virtuelle.md) | Intégration d'une infrastructure réseau NOVATECH | À réaliser |
+## Parcours du projet : les 5 chapitres
 
-Les statuts sont mis à jour au fil de la progression : **À réaliser**, **En cours**, **Validé**, ou **À corriger**.
+### 01 — Étude et conception
 
-## Projet fil rouge : NOVATECH
+**[Ouvrir le chapitre 01 : Étude et conception](https://github.com/mansartdavid/Private/blob/main/TP/Integration-Reseau/TP%2004%20%E2%80%94%20Partie%2001%20%E2%80%94%20%C3%89tude%20et%20conception.md)**
 
-**Contexte fictif :** NetSys Solutions doit intégrer le réseau d'une PME de 30 collaborateurs, répartis en plusieurs services.
+Cette première phase consiste à analyser les besoins du client et à préparer une solution avant toute configuration.
 
-**Périmètre du TP 04 :**
+- Étudier l'organisation des services de la PME.
+- Concevoir la topologie logique du réseau.
+- Élaborer le plan d'adressage IPv4 et la répartition des VLAN.
+- Identifier les liaisons inter-équipements et les besoins de routage.
+- Préparer la matrice des flux autorisés et interdits.
 
-1. Étude du besoin et conception de la topologie.
-2. Configuration des VLAN et des liaisons logiques.
-3. Routage inter-VLAN et déploiement des services réseau.
-4. Sécurisation des accès et administration SSH.
-5. Recette, diagnostic, sauvegarde et livraison.
+**Livrables attendus :** schéma réseau, plan d'adressage et justification des choix techniques.
 
-Le cahier des charges détaillé, les sous-réseaux et les critères d'évaluation figurent dans l'[énoncé du TP 04](TP04-Integration-Reseau-Virtuelle.md).
+### 02 — Intégration des équipements
 
-## Organisation du dossier
+**[Ouvrir le chapitre 02 : Intégration des équipements](https://github.com/mansartdavid/Private/blob/main/TP/Integration-Reseau/TP%2004%20%E2%80%94%20Partie%2002%20%E2%80%94%20Int%C3%A9gration%20des%20%C3%A9quipements.md)**
 
-Structure cible, à compléter progressivement :
+Cette phase transforme l'architecture conçue en une infrastructure fonctionnelle dans le simulateur.
+
+- Déployer les équipements virtuels et organiser les connexions simulées.
+- Appliquer une convention de nommage cohérente.
+- Créer et répartir les VLAN sur les commutateurs.
+- Configurer les ports d'accès et les liaisons trunk.
+- Contrôler la segmentation et sauvegarder les premières configurations.
+
+**Livrables attendus :** projet Packet Tracer et preuves de configuration des VLAN.
+
+### 03 — Routage et services réseau
+
+**[Ouvrir le chapitre 03 : Routage et services réseau](https://github.com/mansartdavid/Private/blob/main/TP/Integration-Reseau/TP%2004%20%E2%80%94%20Partie%2003%20%E2%80%94%20Routage%20et%20services%20r%C3%A9seau.md)**
+
+L'objectif est de rendre les ressources de NOVATECH accessibles aux utilisateurs autorisés.
+
+- Mettre en œuvre le routage inter-VLAN.
+- Déployer l'adressage automatique DHCP.
+- Configurer les adresses fixes des serveurs.
+- Mettre en place le DNS interne et l'intranet HTTP.
+- Tester les communications et l'accès à un réseau externe fictif.
+
+**Livrables attendus :** services fonctionnels, tests de connectivité et captures de validation.
+
+### 04 — Sécurisation et administration
+
+**[Ouvrir le chapitre 04 : Sécurisation et administration]([TP04-04-Securisation-et-Administration.md](https://github.com/mansartdavid/Private/blob/main/TP/Integration-Reseau/TP%2004%20%E2%80%94%20Partie%2004%20%E2%80%94%20S%C3%A9curisation%20et%20administration.md))**
+
+Cette étape vise à contrôler les accès sans interrompre les services légitimes.
+
+- Définir et appliquer les règles de filtrage réseau.
+- Restreindre les communications entre certains VLAN.
+- Isoler le réseau invité des ressources internes.
+- Configurer l'administration distante en SSH.
+- Tester les accès autorisés et les accès refusés.
+
+**Livrables attendus :** matrice de sécurité vérifiée et preuves des restrictions appliquées.
+
+### 05 — Recette, diagnostic et livraison
+
+**[Ouvrir le chapitre 05 : Recette, diagnostic et livraison](https://github.com/mansartdavid/Private/blob/main/TP/Integration-Reseau/TP%2004%20%E2%80%94%20Partie%2005%20%E2%80%94%20Recette%2C%20diagnostic%20et%20livraison.md)**
+
+La dernière phase consiste à valider l'ensemble de l'infrastructure et à préparer sa remise au client.
+
+- Réaliser les tests de recette fonctionnelle et de sécurité.
+- Comparer les résultats observés au cahier des charges.
+- Mener un diagnostic sur un incident simulé.
+- Sauvegarder les configurations et le projet Packet Tracer.
+- Constituer le dossier technique de livraison.
+
+**Livrables attendus :** tableau de recette, compte rendu d'intervention, dossier de preuves et projet final.
+
+## Organisation des documents
 
 ```text
 Integration-Reseau/
 ├── README.md
-├── TP04-Integration-Reseau-Virtuelle.md
-├── projet/
-│   └── NOVATECH.pkt
-├── documentation/
-│   ├── plan-adressage.md
-│   ├── matrice-flux.md
-│   ├── recette.md
-│   └── compte-rendu.md
-└── captures/
-    ├── 01-topologie.png
-    ├── 02-vlan.png
-    ├── 03-routage.png
-    ├── 04-services.png
-    ├── 05-intranet.png
-    └── 06-securite.png
+├── TP04-00-Cahier-des-Charges-Global.md
+├── TP04-01-Etude-et-Conception.md
+├── TP04-02-Integration-des-Equipements.md
+├── TP04-03-Routage-et-Services-Reseau.md
+├── TP04-04-Securisation-et-Administration.md
+└── TP04-05-Recette-Diagnostic-et-Livraison.md
 ```
 
-> Cette arborescence décrit les livrables prévus. Les fichiers ne sont pas nécessairement tous présents dès le début du TP.
+Les liens ci-dessus sont **relatifs** : ils fonctionnent directement dans GitHub lorsque les fichiers portent ces noms et sont placés dans le même dossier que ce README.
 
-## Méthode de travail
+## Finalité pédagogique
 
-Pour chaque mission :
-
-1. **Analyser** les attentes et contraintes.
-2. **Préparer** un schéma ou un tableau avant configuration.
-3. **Configurer** dans le simulateur, sans corrigé immédiat.
-4. **Vérifier** le résultat avec des tests pertinents.
-5. **Documenter** les choix, les commandes utiles et les anomalies.
-6. **Sauvegarder** le projet et les preuves après validation.
-
-### Suivi du TP 04
-
-- [ ] Mission 1 : étude et conception
-- [ ] Mission 2 : intégration des équipements
-- [ ] Mission 3 : services réseau
-- [ ] Mission 4 : sécurité et administration
-- [ ] Mission 5 : recette et livraison
-- [ ] Diagnostic d'incident
-- [ ] Documentation finale relue
-
-## Preuves et dossier professionnel
-
-Les captures d'écran servent à démontrer le travail réalisé, sans multiplier les images inutiles. Pour chaque preuve, préciser :
-
-- Le **contexte** du test ou de la configuration.
-- Le **résultat attendu**.
-- Le **résultat observé**.
-- La **conclusion** et, si nécessaire, la correction apportée.
-
-Ces éléments pourront être sélectionnés et reformulés pour illustrer les compétences mobilisées dans mon **dossier professionnel TSSR**. Le dépôt GitHub est un support de travail et ne remplace pas les exigences officielles de ce dossier.
-
-## Bonnes pratiques
-
-- Utiliser des noms cohérents pour les équipements et fichiers.
-- Conserver les configurations et versions importantes du projet.
-- Ne jamais publier de mots de passe réels, de données personnelles ou d'informations d'entreprise confidentielles.
-- Distinguer les résultats **simulés** des tests réalisés sur du matériel réel.
-- Signaler les limites du simulateur et les éventuels écarts au cahier des charges.
-
-## État d'avancement
-
-**Statut actuel :** à réaliser.  
-**Prochaine étape :** concevoir la topologie logique de NOVATECH et préparer le plan d'adressage.
-
----
-
-*Laboratoire personnel d'apprentissage et de mise en pratique des compétences TSSR.*
+Ce projet me permet de mettre en pratique les compétences d'un technicien d'intégration réseau : **analyser, concevoir, déployer, sécuriser, tester et documenter** une infrastructure répondant à un besoin client.
